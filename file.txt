@@ -1,0 +1,20 @@
+role-system/
+│
+├── db.php                # Database connection
+├── login.php             # Login page
+├── logout.php            # Logout page
+├── dashboard.php         # Dashboard with navigation
+├── logs.php              # Logs page (Admin only)
+│
+├── users/                # User management
+│   ├── create.php        # Admin creates users
+│   ├── list.php          # View users
+│
+├── inventory/            # Inventory Tracking
+│   ├── index.php
+│
+├── stock/                # Stock Management
+│   ├── index.php
+│
+└── css/
+    └── style.css
